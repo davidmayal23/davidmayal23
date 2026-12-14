@@ -5,7 +5,7 @@
   <a href="https://www.linkedin.com/in/david-maya-lopera/">LinkedIn</a>
 </p>
 
-I work on computer vision, edge AI and MLOps: getting models from training to deployment on real hardware, where memory, latency and reliability set the rules.
+I work on edge AI and MLOps: getting models from training to deployment on real hardware, where memory, latency and reliability set the rules.
 
 ## What I work with
 
