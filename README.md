@@ -22,7 +22,7 @@ I work on computer vision, edge AI and MLOps: getting models from training to de
 ## Academic projects
 
 - **Reinforcement learning for power electronics:** Q-learning control of a modular multilevel converter (2023–2024).
-- **Metaheuristic optimization:** compared genetic algorithm, particle swarm, grey wolf, ant colony, differential evolution, harmony search and simulated annealing on a hydrogen tank fatigue model.
+- **Metaheuristic optimization:** benchmarked particle swarm, differential evolution, grey wolf, harmony search and dual annealing to fit a fatigue model for composite hydrogen tanks.
 - **Satellite imagery for water monitoring:** with a non-profit partner, built tools that map water bodies from satellite images to support the monitoring of water pollution.
 
 ## Open to
